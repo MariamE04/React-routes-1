@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router'
-import bookFacade from '../bookFacade'
+import bookFacade from '../bookFacade';
+
 const BookList = () => {
     const [books, setBooks] = useState(bookFacade.getBooks());
     console.log(books)

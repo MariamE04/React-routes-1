@@ -1,5 +1,5 @@
 import { useParams} from "react-router";
-import bookFacade from '../bookFacade'
+import bookFacade from '../bookFacade';
 
 const DetailsView = () => {
   const { bookId, val } = useParams();

@@ -23,6 +23,9 @@ const Header = () => {
         <li>
         <NavLink to="/dynamic/Somererefgefef">Dynamic</NavLink>
         </li>
+        <li><NavLink to="/add-book">Add Book</NavLink></li>
+        <li><NavLink to="/find-book">Find Book</NavLink></li>
+      
       </nav>
     </>
   );
