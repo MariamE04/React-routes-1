@@ -6,7 +6,7 @@ const BookList = () => {
     console.log(books)
     const handleDelete = (evt) => {
         console.log('TARGET: ',evt.target)
-        bookFacade.deleteBook(evt.target.id);
+        bookFacade.deleteBook(Number(evt.target.id));
         setBooks([...bookFacade.getBooks()])
         console.log(books);
     }
