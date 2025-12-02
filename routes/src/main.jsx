@@ -1,9 +1,10 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router";
-import App from "./app";
-import showDetails from "./components/ShowDetails";
+import App from "./App";
+import DetailsView from "./components/DetailsView"
 import NotFound from "./components/NotFound";
+import BookList from "./components/BookList";
 
 const root = document.getElementById("root");
 
@@ -11,17 +12,14 @@ ReactDOM.createRoot(root).render(
   <BrowserRouter>
     <Routes>
       <Route path="/" element={<App />} >
-      <Route path="/newPath" element={<h1>Welcome to the new path</h1>}/>
-      <Route path="/secondPath" element={<h1>Welcome to the second path</h1>}/>
-
-  <Route path="/parent">
-      <Route index element={<h2> This is the parent index route</h2>} />
-        <Route path="childe1" element={<h2>This is child 1 of parent</h2>}/>
-        <Route path="childe2" element={<h2>This is child 2 of parent</h2>}/>
-        <Route path=":dynamicID" element={<showDetails/>}/>
-    </Route>
-    </Route>
-    <Route path="*" element={<NotFound/>}/>
- </Routes>
+        <Route path="/books">
+          <Route index element={<BookList/>}/>
+          <Route path=":bookId" element={<DetailsView/>}/>
+        </Route>
+        <Route path="/demo" element={<h1>Demo</h1>} />
+        <Route path="/dynamic/:val" element={<DetailsView/>}/>
+        <Route path="*" element={<NotFound/>}/>
+      </Route>
+    </Routes>
   </BrowserRouter>,
 );
