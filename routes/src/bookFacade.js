@@ -33,3 +33,11 @@ return {
 
 let returnVal =  bookFacade()
 export default returnVal;
+
+//Indeholder alle CRUD-metoder:
+  // getBooks() – returnerer liste
+  // findBook(id) – finder en bog
+  // addBook(book) – tilføjer en bog
+  // deleteBook(id) – sletter en bog
+  // Vi returnerer et objekt med metoderne, som vi importerer i komponenter.
+  // Simulerer backend i memory.

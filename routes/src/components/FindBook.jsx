@@ -1,6 +1,11 @@
 import { useState } from "react";
 import bookFacade from '../bookFacade';
 
+// FindBook.jsx – søg efter bog
+// Input for id
+// Klik på Find → bruger bookFacade.findBook(id)
+// Viser bogen hvis fundet.
+
 function FindBook() {
   const [id, setId] = useState("");
   const [book, setBook] = useState(null);

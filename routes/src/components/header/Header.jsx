@@ -1,14 +1,15 @@
 import { NavLink } from "react-router";
 import './header.css';
 
-
+// Header.jsx – navigation
 const Header = () => {
   return (
     <>
       <nav className="header">
         <li>
 
-        <NavLink to="/" end>
+{/*NavLink er en link-komponent, som ændrer URL'en og opdaterer <Outlet /> uden reload. */}
+        <NavLink to="/" end>  {/*end betyder: Linket er kun aktivt, hvis stien matcher præcist (/books vs /books/123).*/}
           Home
         </NavLink>
         </li>
@@ -31,3 +32,5 @@ const Header = () => {
   );
 };
 export default Header;
+
+{/*Aktiv link styling kan håndteres med .active i CSS. */}

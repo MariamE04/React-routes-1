@@ -1,6 +1,9 @@
 import { useState } from "react";
 import bookFacade from '../bookFacade';
 
+// Har en form med title og info
+// handleSubmit tilføjer bogen til bookFacade.
+// Data bliver ikke gemt permanent – det er kun i memory, og refresh nulstiller listen.
 
 function AddBook() {
   const [title, setTitle] = useState("");
